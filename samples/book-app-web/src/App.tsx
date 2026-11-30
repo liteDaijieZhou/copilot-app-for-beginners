@@ -70,7 +70,9 @@ export default function App() {
 
       <section className="book-results" aria-live="polite">
         <div className="results-heading">
-          <h2>{filteredBooks.length} books shown</h2>
+          <h2>
+            {filteredBooks.length} {filteredBooks.length === 1 ? "book" : "books"} shown
+          </h2>
           <p>Stats update as filters change so learners can validate behavior quickly.</p>
         </div>
 
